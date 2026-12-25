@@ -370,11 +370,12 @@ interface MediaRecorder : EventTarget {
 
       <li>If <var>timeslice</var> is not <code>undefined</code>, then once a
       minimum of <var>timeslice</var> milliseconds of data have been collected,
-      or some minimum time slice imposed by the UA, whichever is greater, start
-      gathering data into a new {{Blob}} <var>blob</var>, and queue a task,
+      or some minimum time slice imposed by the UA, whichever is greater, let
+      <var>completedBlob</var> be <var>blob</var>, set <var>blob</var> to a new
+      {{Blob}} and start gathering data into it, and queue a task,
       using the DOM manipulation task source, that
       <a data-lt="fire a blob event">fires a blob event</a> named
-      <a event>dataavailable</a> at <var>recorder</var> with <var>blob</var>.
+      <a event>dataavailable</a> at <var>recorder</var> with <var>completedBlob</var>.
 
       Note that an <code>undefined</code> value of <var>timeslice</var> will
       be understood as the largest <code>unsigned long</code> value.</li>
