@@ -288,7 +288,7 @@ interface MediaRecorder : EventTarget {
       fully specified, the User Agent specifies them in |recorder|'s current
       configuration. The User Agent MAY take the sources of the tracks in
       |tracks| into account when deciding which container and codecs to
-      use.</li>
+      use.
       <div class="note">
         By looking at the sources of the tracks in |tracks| when recording
         starts, the User Agent could choose a configuration that avoids
@@ -298,7 +298,7 @@ interface MediaRecorder : EventTarget {
         should it be known. However, if the codec of the RTP stream changes
         while recording, the User Agent has to be prepared to re-encode it to
         avoid interruptions.
-      </div>
+      </div></li>
       <li>If the User Agent does not support the specified combination of media
       type/subtype, codecs and container, then it MUST abort the remaining
       steps and queue a task, using the DOM manipulation task source, that runs
@@ -659,7 +659,7 @@ dictionary MediaRecorderOptions {
   distributed among the present track encoders as the UA sees fit.</dd>
   
   <dt><dfn dict-member for="MediaRecorderOptions"><code>audioBitrateMode</code></dfn></dt>
-  <dd>Specifes the {{BitrateMode}} that should be used to encode the Audio track(s).</dd>
+  <dd>Specifies the {{BitrateMode}} that should be used to encode the Audio track(s).</dd>
 
   <dt><dfn dict-member for="MediaRecorderOptions"><code>videoKeyFrameIntervalDuration</code></dfn></dt>
   <dd>Specifies the nominal interval in time between key frames in the encoded video stream.
@@ -706,7 +706,7 @@ enum RecordingState {
 
 <dl class="domintro">
   <dt><dfn enum-value for="RecordingState"><code>inactive</code></dfn></dt>
-  <dd>Recording is not occuring: Either it has not been started or it has been
+  <dd>Recording is not occurring: Either it has not been started or it has been
   stopped.</dd>
 
   <dt><dfn enum-value for="RecordingState"><code>recording</code></dfn></dt>
