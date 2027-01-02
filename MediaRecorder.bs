@@ -979,7 +979,7 @@ with minimal modifications.
 
 ## Recording webcam video and audio ## {#example2}
 
-This example captures an video+audio {{MediaStream}} using {{MediaDevices/getUserMedia()}},
+This example captures a video+audio {{MediaStream}} using {{MediaDevices/getUserMedia()}},
 plugs it into a <code>&lt;video&gt;</code> tag and tries to record it,
 retrieving the recorded chunks via the {{ondataavailable}} event.  Note that the
 recording will go on forever until either MediaRecorder is {{stop()}}ed or all
